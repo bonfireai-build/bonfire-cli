@@ -1,0 +1,25 @@
+{
+  "name": "bonfire",
+  "version": "0.1.0",
+  "description": "Review and import a local project into a new personal Bonfire Project.",
+  "author": {
+    "name": "Bonfire",
+    "url": "https://app.bonfireai.build"
+  },
+  "homepage": "https://app.bonfireai.build",
+  "repository": "https://github.com/bonfireai-build/bonfire-cli",
+  "keywords": ["bonfire", "local-project", "project-sharing"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Bonfire",
+    "shortDescription": "Import a reviewed local project into Bonfire",
+    "longDescription": "Review local files, exclude private material, and import the confirmed snapshot into a new personal Bonfire Project.",
+    "developerName": "Bonfire",
+    "category": "Productivity",
+    "capabilities": ["Write"],
+    "websiteURL": "https://app.bonfireai.build",
+    "defaultPrompt": [
+      "Review and share this local project to Bonfire."
+    ]
+  }
+}

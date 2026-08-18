@@ -1,0 +1,43 @@
+{
+  "name": "@bonfire/cli",
+  "version": "0.1.0",
+  "description": "Share a local agent workspace to Bonfire",
+  "homepage": "https://app.bonfireai.build",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bonfireai-build/bonfire-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bonfireai-build/bonfire-cli/issues"
+  },
+  "type": "module",
+  "bin": {
+    "bonfire": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "!dist/*.test.js",
+    "!dist/*.test.d.ts",
+    "skills",
+    "plugin.json",
+    ".codex-plugin"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepack": "npm run build",
+    "test": "tsx --test src/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bonfire Share"
+  short_description: "Safely share a local project to Bonfire"
+  default_prompt: "Use $bonfire-share to review and share this local project to Bonfire."

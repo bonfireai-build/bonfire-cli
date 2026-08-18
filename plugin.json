@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bonfire",
+  "version": "0.1.0",
+  "description": "Review and import a local project into a new personal Bonfire Project.",
+  "author": {
+    "name": "Bonfire"
+  },
+  "homepage": "https://app.bonfireai.build",
+  "repository": "https://github.com/bonfireai-build/bonfire-cli"
+}
