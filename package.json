@@ -24,9 +24,12 @@
   ],
   "scripts": {
     "build": "tsc",
+    "check": "npm test && npm run typecheck && npm run build && npm run validate:plugin",
     "prepack": "npm run build",
+    "prepublishOnly": "npm run check",
     "test": "tsx --test src/*.test.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "validate:plugin": "node scripts/validate-plugin.mjs"
   },
   "devDependencies": {
     "@types/node": "^25.9.3",
